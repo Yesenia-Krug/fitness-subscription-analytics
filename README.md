@@ -81,8 +81,3 @@ Analysis of **9,300 customers** and **64,979 transactions** (including **51,982 
 * **2024 Cohort:** Crosses Total CAC ($501,537) at **Month 7** ($532,921 cumulative subscription revenue) and reaches **187.9%** recovery ($942,512) by Month 24.
 * **2025 Cohort:** Recovers **$1,063,636** (91.5% of its $1,162,459 Total CAC) by Month 12, leaving a **$98,823** subscription payback gap due to a steeper Month 2–3 revenue drop (-43.9% vs. -36.1% in 2024) and shorter tenure for late-2025 signups.
 * **Non-Subscription Add-Ons:** Including add-on transactions (Fitness Challenges, Nutrition Plans, PT Sessions, and Annual Upgrades) shortens break-even to **Month 4** for the 2024 cohort and **Month 6** for the 2025 cohort.
-
-### Power BI Setup Summary (`CAC vs. LTV`)
-
-* Define `Cohort Month` per customer (`MIN(transactions[Transaction_Date])`), `Cohort Year = YEAR(customers[Cohort Month])`, and `Months Since Acquisition` in `transactions`.
-* Create `Total CAC = SUM(customers[CAC])` and a cumulative subscription LTV measure, plot cumulative LTV over time on a line chart, add `[Total CAC]` via `fx` as a constant line, and filter by `Cohort Year` (`2024` vs. `2025`).
